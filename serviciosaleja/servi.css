@@ -1,0 +1,21 @@
+.mainSection {
+    width: 80vw;
+    height: auto;
+    border: 1px solid;
+    margin: 10px auto;
+    
+
+}
+
+.mainDiv {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.mainArticle {
+    width: 10vw;
+    height: auto;
+    border: 1px solid;
+    margin: 10px;
+}
