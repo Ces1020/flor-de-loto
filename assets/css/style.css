@@ -1,0 +1,337 @@
+                /* == variables == */
+
+:root {
+    --color-gris_oscuro: #333;
+    --color-claro: #f3f1c4;
+    --color-transparente_vidrio: #29291f21;
+    --color-semiTransparente : #29291fa8;
+
+    --sombra-clara: 2px 2px 15px #c4c4c4 , -2px -2px 15px #c4c4c4 ;
+    --sombra-oscura: 2px 2px 15px #333 , -2px -2px 15px #333 ;
+
+    
+}
+
+                /* ===== reset and global */
+* {
+    margin: 0;                
+    padding: 0;              
+    box-sizing: border-box;  
+}
+
+                /* ===== estilos generales ===== */
+
+body {
+    margin: 0 0.1em;       
+    color: var(--color-gris_oscuro);
+}
+
+.link {
+    text-decoration: none;   
+    color: var(--color-gris_oscuro);              
+}
+
+
+                /* == contenedores == */
+
+/* Contenido principal (main) */
+.contentMain {
+    display: flex;              
+    flex-direction: column;     
+}
+
+/* Todas las secciones generales */
+.section {
+    margin: 2em 0;          
+    width: 100%;               
+    height: auto;              
+}
+
+/* Cartas (ejemplo: inicio y nosotros) */
+.card {
+    width: 90%;                
+    background-color: var(--color-semiTransparente);
+    color: var(--color-claro);  
+    padding: 2em;              
+    margin: auto;              
+    border-radius: 10px;        
+    box-shadow: var(--sombra-clara) ;
+}
+/* Contenedor de los items */
+.content {
+    display: flex;              
+    gap: 1em;                   
+    overflow: scroll;           
+    padding: 1em;               
+}
+
+/* Contenedores de texto */
+.contentText {
+    display: flex;              
+    flex-direction: column;
+    align-items: center ;
+    white-space: pre-line;      
+    padding: 0.3em;             
+}
+
+/* Subcontenedores de texto dentro de un item */
+.subContentText {
+    height: auto;               
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+}
+
+.subContent {
+    height: 50%;
+}
+
+/* Todos los items */
+.item {
+    min-width: 10em;
+    
+    display: flex;
+    flex-direction: column;     
+    text-align: left;          
+    
+    border-radius: 0.3em;       
+    border: none;               
+    box-shadow: var(--sombra-clara) ; 
+}
+
+/* Div del header */
+.divHeader {
+    padding-bottom: 3em;        
+}
+
+                /* == elementos == */
+.link-ver-mas {
+    justify-items: end;
+
+}
+
+/* Todas las imágenes */
+.img {
+    height: 50%;
+    transform: scale(0.96);    
+    border-radius: 0.2em;  
+    width: 100%;     
+}
+
+/* Imagen del inicio (principal) */
+.imgStart {
+    width: 50%;                
+}
+
+/* Todos los párrafos */
+.text {
+    text-align: justify;      
+    padding: 0.5em;            
+}
+
+/* Todos los títulos */
+.title {
+    margin: 1em;               
+}
+
+/* Solo los h3 */
+.titleThree {
+    text-align: center;         
+}
+
+
+                /* == header == */
+
+.header {
+    position: fixed;              
+    width: 100%;                 
+    z-index: 100;                 
+    background-color: var(--color-transparente_vidrio); 
+    backdrop-filter: blur(0.5px);
+    box-shadow: var(--sombra-oscura);
+}
+
+/* Contenedor que agrupa los elementos principales del header */
+.section_header {
+    display: grid;               
+    grid-template-columns: 1fr 1fr; 
+    background-color: #29291f13; 
+    padding: 0.2em;              
+}
+
+/* Contenedor interno que alinea sus elementos */
+.content_header {
+    display: flex;                
+}
+
+/* Logo */
+.imgLogo {
+    width: 2.5em; 
+    height: auto;                  
+}
+
+/* Menú de navegación con las rutas (ej: inicio, login, etc.) */
+.menu {
+    flex-direction: row-reverse;  
+}
+
+
+.listItem {
+    list-style: none;
+    text-align: center;
+
+}
+
+.listItem > a{
+    color: #250a41;
+}
+
+/* Botón de menú (generalmente para responsive, hamburguesa) */
+.menu-toggle {
+    display: none;               
+    font-size: 2rem;            
+    background: none;            
+    border: none;             
+    cursor: pointer;            
+    color: var(--color-gris_oscuro); 
+}
+
+.textHeader {
+    padding-top: 1em;
+}
+
+                /* == footer == */
+
+.footer {
+    min-width: 100%;        
+    background-color: var(--color-semiTransparente);
+    color:var(--color-claro);           
+}
+
+.contentFooter {
+    display: flex;             
+    flex-direction: column;     
+    padding: 1em;              
+}
+
+/* == listas del footer == */
+.listFooter {
+    margin: 1em;                
+    list-style: none;          
+    text-align: left;          
+}
+
+.listFooterImg {
+    display: flex;             
+}
+
+.listFooterImg > li {
+    width: 10%;               
+    margin: auto;             
+}
+
+.listFooterImg > li > img{
+    width: 100%;               
+    padding: 0;               
+}
+
+/* == input del footer == */
+.inputFooter {
+    display: flex;             
+    flex-direction: column;   
+    gap: 1em;                 
+    
+}
+
+.contentFooter{
+    border-top: 1px solid;      
+}
+
+.inputEmail  {
+    background-color: var(--color-transparente_vidrio);
+    border: none;               
+    border-bottom:  1px solid; 
+    border-radius: 0.5em;       
+    padding: 5px;               
+    
+}
+
+.inputEmail:focus {
+    border: none;               
+}
+
+/* Añade un asterisco después del texto de la etiqueta */
+.labelEmail::after {
+    content: "*";              
+}
+
+/* == segunda sección del footer == */
+.contentFooterTwo {
+    text-align: center;         
+    align-items: center;       
+}
+
+.linkFooter {
+    list-style: none;           
+    color: var(--color-claro);           
+}
+
+                /* == media == */
+
+/* Modo móvil (pantallas menores a 768px) */
+@media (max-width: 768px) {
+.nav-header {
+    display: none; 
+    flex-direction: column;
+    background: var(--color-transparente_vidrio);
+    position: absolute;
+    top: 4em; 
+    right: 1em;
+    width: auto;
+    box-shadow: var(--sombra-oscura);
+    padding: 2em;
+}
+
+.menu-toggle {
+    display: block; 
+}
+
+.nav-header.active {
+    display: flex; 
+}
+}
+
+@media screen and (max-width: 768px) {
+    .header {
+        background-color: #333333bd;
+        color: var(--color-claro);
+        box-shadow: none;
+    }
+
+    .section {
+        margin: 0;
+        padding: 10%;
+    }
+    .card {
+        width: 70%;   
+        height: 60%;
+        box-shadow: none;
+        padding: 5%;
+    }
+
+    .item {
+        width: 30%;   
+        height: auto;
+
+    }
+}
+
+
+
+/* 
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhl5JTATYyczutau1D99kGA-4pYt1Q14IZEQ&s 
+
+https://thumbs.dreamstime.com/b/un-tranquilo-estudio-de-yoga-con-iluminaci%C3%B3n-suave-y-decoraci%C3%B3n-zen-310122432.jpg
+*/
